@@ -599,7 +599,7 @@ class _AdminHomeScreenState extends State<AdminHomeScreen> {
                   icon: Icons.bar_chart_rounded,
                   color: const Color(0xFFFFBD3F),
                   onTap: () {
-                    Navigator.pushReplacement(
+                    Navigator.push(
                       context,
                       MaterialPageRoute(
                         builder: (context) => const AddAttendanceScreen(),
@@ -931,6 +931,14 @@ class _AdminHomeScreenState extends State<AdminHomeScreen> {
           Navigator.push(
             context,
             MaterialPageRoute(builder: (context) => const RecordsScreen()),
+          );
+          return;
+        }
+
+        if (index == 3) {
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (context) => const AdminProfileScreen()),
           );
           return;
         }
